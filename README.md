@@ -104,7 +104,7 @@ using var client = new IpGeolocationClient(
     new IpGeolocationClientConfig(apiKey: Environment.GetEnvironmentVariable("IPGEO_API_KEY")));
 ```
 
-### Request-Origin Auth
+### Request Origin Auth
 
 ```csharp
 using IPGeolocation;
@@ -381,25 +381,25 @@ catch (ApiException error)
 ## Frequently Asked Questions
 
 <details>
-<summary>Can I use this SDK without an API key?</summary>
+<summary>Can I Use This SDK without an API Key?</summary>
 
 Only for single lookup with paid-plan request-origin auth. Bulk lookup always requires an API key.
 </details>
 
 <details>
-<summary>Can I request XML and still get typed models?</summary>
+<summary>Can I Request XML and Still Get Typed Models?</summary>
 
 No. Typed methods only support JSON. Use `LookupIpGeolocationRawAsync` or `BulkLookupIpGeolocationRawAsync` for XML.
 </details>
 
 <details>
-<summary>Does domain lookup work on the free plan?</summary>
+<summary>Does Domain Lookup Work on the Free Plan?</summary>
 
 No. Domain lookup is a paid-plan feature.
 </details>
 
 <details>
-<summary>How do I get security, abuse, hostname, or user-agent data?</summary>
+<summary>How Do I Get Security, Abuse, Hostname, or User-Agent Data?</summary>
 
 Pass the right modules in `include`, for example `security`, `abuse`, `hostname`, or `user_agent`.
 </details>
