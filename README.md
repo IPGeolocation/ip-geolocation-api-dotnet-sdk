@@ -104,7 +104,7 @@ using var client = new IpGeolocationClient(
     new IpGeolocationClientConfig(apiKey: Environment.GetEnvironmentVariable("IPGEO_API_KEY")));
 ```
 
-### Request-Origin Auth
+### Request Origin Auth
 
 ```csharp
 using IPGeolocation;
